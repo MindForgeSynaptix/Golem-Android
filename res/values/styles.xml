@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rock">#1a1918</color>
+    <style name="Golem" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/rock</item>
+        <item name="android:statusBarColor">@color/rock</item>
+        <item name="android:navigationBarColor">@color/rock</item>
+        <item name="android:colorAccent">#62b0ff</item>
+    </style>
+</resources>

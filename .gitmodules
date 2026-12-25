@@ -1,0 +1,3 @@
+[submodule "golem"]
+	path = golem
+	url = https://github.com/MindForgeSynaptix/Golem.git

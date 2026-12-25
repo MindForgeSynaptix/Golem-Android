@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texty mimo stránku: oznámení. Zbytek je v Golemovi, apps/desktop/src (i18n). -->
+<resources>
+    <string name="channel_link">Spojení s počítačem</string>
+    <string name="channel_link_about">Tiché oznámení, dokud aplikace hlídá Golema na pozadí</string>
+    <string name="channel_ask">Golem čeká na tebe</string>
+    <string name="channel_done">Hotová práce</string>
+    <string name="link_on">Připojeno k počítači %1$s</string>
+    <string name="link_off">Počítač neodpovídá, zkouším to dál</string>
+    <string name="link_denied">Počítač tenhle telefon odmítl</string>
+    <string name="working">Golem pracuje</string>
+    <string name="finished">Golem dokončil práci</string>
+    <string name="tap">Klepnutím otevřeš Golema</string>
+</resources>

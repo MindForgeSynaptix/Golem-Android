@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_link">Connection to the computer</string>
+    <string name="channel_link_about">Silent notification while the app watches Golem in the background</string>
+    <string name="channel_ask">Golem is waiting for you</string>
+    <string name="channel_done">Finished work</string>
+    <string name="link_on">Connected to %1$s</string>
+    <string name="link_off">The computer is not answering, still trying</string>
+    <string name="link_denied">The computer refused this phone</string>
+    <string name="working">Golem is working</string>
+    <string name="finished">Golem finished the work</string>
+    <string name="tap">Tap to open Golem</string>
+</resources>

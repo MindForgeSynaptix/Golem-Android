@@ -1,0 +1,17 @@
+/build/
+__pycache__/
+# podpisový klíč a hesla do repozitáře nikdy nepatří
+/key/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+heslo.txt
+.env
+.env.*
+local.properties
+# hotové aplikace jsou ve vydáních
+*.apk
+*.aab
